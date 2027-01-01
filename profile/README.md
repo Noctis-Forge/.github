@@ -1,5 +1,6 @@
 ## Hello all
-An independent open source organization developing Noctis, a customized exteraGram fork.
+An independent open source organization.
 
-- [Noctis](https://github.com/Noctis-Forge/Noctis)
-- [exteraGram](https://github.com/exteraSquad/exteraGram)
+Projects:
+  - [Noctis](https://github.com/Noctis-Forge/Noctis)
+
