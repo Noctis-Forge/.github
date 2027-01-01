@@ -2,5 +2,5 @@
 An independent open source organization.
 
 Projects:
-  - [Noctis](https://github.com/Noctis-Forge/Noctis)
+  - [tNoctis](https://github.com/Noctis-Forge/tNoctis)
 
