@@ -9,6 +9,7 @@ This is an independent open source organization.
 ---
 ### Organization composition:
 
-Owner: [ItzDdwq](https://github.com/ItzDdwq)
+Owner: 
+- [ItzDdwq](https://github.com/ItzDdwq)
 
 Members: none
