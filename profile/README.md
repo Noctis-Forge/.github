@@ -1,6 +1,4 @@
 ## Hello all
-An independent open source organization.
-
-Projects:
-  - [tNoctis](https://github.com/Noctis-Forge/tNoctis)
+- An independent open source organization.
+- Our [projects](https://github.com/Noctis-Forge/repositories)
 
